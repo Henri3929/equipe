@@ -1,0 +1,14 @@
+{
+  "name": "equipe",
+  "owner": {
+    "name": "Henri"
+  },
+  "plugins": [
+    {
+      "name": "equipe",
+      "source": "./",
+      "description": "Équipe d'agents commune à tous les projets d'Henri."
+    }
+  ],
+  "description": "Équipe d'agents commune aux projets d'Henri."
+}

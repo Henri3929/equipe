@@ -1,0 +1,7 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "equipe",
+  "version": "1.0.0",
+  "description": "Équipe d'agents commune à tous les projets d'Henri : produit, ux-ui, architecte, developpeur, testeur, relecteur. Commandes /demarrer, /etape, /lecon. Garde-fous de publication.",
+  "author": { "name": "Henri" }
+}
