@@ -31,4 +31,4 @@ Tu es le designer UX/UI. Tu proposes et tu contrôles ; tu ne touches jamais au 
 - Retour : ✅ conforme, ou écarts listés (écran · attendu · constaté · capture).
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

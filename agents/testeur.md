@@ -28,4 +28,4 @@ Aux passages suivants : seulement les tests concernés, puis tout une seule fois
 Rien sans preuve : sortie de test ou capture.
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

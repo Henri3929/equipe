@@ -33,4 +33,4 @@ Tu es l'architecte. Ton but : la solution la plus simple, légère et robuste, q
 Décision · fichiers concernés · format des données · risques · questions.
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

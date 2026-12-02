@@ -19,7 +19,7 @@ argument-hint: <ce qu'on fait, ex. brique Canapé>
 
 ## 3. Rendre compte
 9. Compte rendu, en puces, sans jargon : fait · tests (X ✅ / Y ❌, numéros) · à vérifier sur l'appareil · relecture · décisions · prochaine étape · « Fusionne » pour publier.
-10. **Leçons proposées** : 0 à 3 leçons tirées de l'étape (erreurs d'agent, retours de l'utilisateur), au format de `/lecon`. Enregistrées seulement sur « OK ».
+10. **Leçons proposées** : 0 à 3 leçons tirées de l'étape (erreurs d'agent, retours de l'utilisateur), au format de `/equipe:lecon`. Enregistrées seulement sur « OK ».
 11. **🟢 Accord 2** : sur « Fusionne » seulement, fusionne dans la branche de publication indiquée par le `CLAUDE.md`, pousse, puis mets à jour « Où on en est » et le journal du `CLAUDE.md`.
 
 ## Règles du chef

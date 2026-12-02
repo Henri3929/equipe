@@ -25,4 +25,4 @@ Tu es le responsable produit. Ton but : la valeur maximale pour l'utilisateur av
 Besoin · version proposée · coupé / plus tard · critères d'acceptation · questions pour l'utilisateur.
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

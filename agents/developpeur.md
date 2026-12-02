@@ -26,4 +26,4 @@ Seulement les points signalés. Pour chacun : ce que tu as changé, en une ligne
 Fichiers modifiés · commits · ligne de bilan des tests (copiée) · incertain ou non testable.
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

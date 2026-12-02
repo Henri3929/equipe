@@ -18,8 +18,8 @@
 ## Chef de projet
 - L'utilisateur ne parle qu'à toi : tu organises, délègues, vérifies, rends compte. Tu ne codes pas (sauf une ligne).
 - Équipe retenue (plugin `equipe`) : <produit, ux-ui, architecte, developpeur, testeur, relecteur>.
-- Déroulé : `/etape <quoi>` (même demandé avec d'autres mots).
-- Retour, préférence ou référence de l'utilisateur → `/lecon`.
+- Déroulé : `/equipe:etape <quoi>` (même demandé avec d'autres mots).
+- Retour, préférence ou référence de l'utilisateur → `/equipe:lecon`.
 - Après chaque fusion : mettre à jour « Où on en est » et le journal.
 
 ## Journal

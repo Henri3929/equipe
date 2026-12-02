@@ -25,4 +25,4 @@ Ignore les questions de goût et de style d'écriture : seulement ce qui casse, 
 **✅ OK**, ou **⚠️** + liste : *bloquant* / *mineur* · fichier:ligne · correction attendue en une phrase.
 
 ## Leçons
-<!-- Ajoutées par /lecon. Une leçon = une règle + un exemple court. -->
+<!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

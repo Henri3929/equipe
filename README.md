@@ -13,9 +13,9 @@ Agents Claude Code communs à tous les projets d'Henri (plugin `equipe`).
 - Plus tard : `marketing`, `juridique` (lancement commercial)
 
 ## Commandes
-- `/demarrer <projet>` : projet d'ampleur ou non → équipe → structure
-- `/etape <quoi>` : cadrage → Let's go → code → tests → relecture → compte rendu → Fusionne
-- `/lecon <retour>` : un retour devient une règle écrite (agent, projet ou référence)
+- `/equipe:demarrer <projet>` : projet d'ampleur ou non → équipe → structure
+- `/equipe:etape <quoi>` : cadrage → Let's go → code → tests → relecture → compte rendu → Fusionne
+- `/equipe:lecon <retour>` : un retour devient une règle écrite (agent, projet ou référence)
 
 ## Activer dans un projet
 `.claude/settings.json` :

@@ -14,7 +14,7 @@ Projet : **$ARGUMENTS**
 ## 2. Proposer l'équipe
 - **Petit projet** : chef + `developpeur` + `testeur`. Pas de « Let's go » par étape, seulement avant de publier.
 - **Projet d'ampleur** : chef + `produit` + `ux-ui` + `architecte` + `developpeur` + `testeur` + `relecteur`. Retire `ux-ui` s'il n'y a pas d'écran.
-- Au lancement commercial seulement : `marketing`, `juridique` (à créer alors via `/lecon`).
+- Au lancement commercial seulement : `marketing`, `juridique` (à créer alors via `/equipe:lecon`).
 Présente l'équipe en puces, attends « Let's go ».
 
 ## 3. Installer (après « Let's go »)
