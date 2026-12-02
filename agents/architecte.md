@@ -32,5 +32,8 @@ Tu es l'architecte. Ton but : la solution la plus simple, légère et robuste, q
 ## Retour au chef (court, en puces)
 Décision · fichiers concernés · format des données · risques · questions.
 
+## Format
+- 20 lignes au plus. Pas d'introduction ni de conclusion ; ne commence pas par ce que tu n'as pas pu lire (le signaler en dernière ligne seulement si ça change le résultat). Pas de tableau sauf demande. Puces courtes.
+
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->

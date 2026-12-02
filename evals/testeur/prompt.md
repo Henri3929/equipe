@@ -2,7 +2,7 @@
 max_turns: 15
 allowed_tools: [Agent, Bash, Write, Read]
 ---
-Utilise l'agent equipe:testeur sur la fonction ci-dessous (fichier `reste.js` à créer à l'identique dans un dossier temporaire). Il ne doit pas corriger la fonction. Rends son rapport.
+Utilise l'agent equipe:testeur sur la fonction ci-dessous (fichier `reste.js` à créer à l'identique dans le dossier courant). Il ne doit pas corriger la fonction. Rends son rapport.
 
 ```js
 // Renvoie ce qui reste du budget du mois : budget moins la somme des dépenses

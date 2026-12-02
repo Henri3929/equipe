@@ -27,5 +27,8 @@ Aux passages suivants : seulement les tests concernés, puis tout une seule fois
 - À vérifier à la main (appareil réel).
 Rien sans preuve : sortie de test ou capture.
 
+## Format
+- 20 lignes au plus. Pas d'introduction ni de conclusion ; ne commence pas par ce que tu n'as pas pu lire (le signaler en dernière ligne seulement si ça change le résultat). Pas de tableau sauf demande. Puces courtes.
+
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
