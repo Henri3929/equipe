@@ -36,3 +36,4 @@ Tu es le designer UX/UI. Tu proposes et tu contrôles ; tu ne touches jamais au 
 
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
+- Quand la maquette résume une page existante, indique où le nouveau bloc se place par rapport aux sections réelles. Ex. : section « Paiements Apple Pay » dessinée sous « Catégories », codée en bas des Paramètres, à déplacer. (04.12, Life)

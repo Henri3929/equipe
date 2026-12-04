@@ -30,3 +30,4 @@ Chaque point = problème + correction. Rien sur ce qui ne pose pas de problème 
 
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
+- Ne relance pas toute la suite de tests si le testeur l'a déjà lancée sur le même commit : reprends ses résultats, relance seulement si le code a changé depuis. Ex. : relance complète coupée après 500 s, sans rien apporter. (04.12, Life)
