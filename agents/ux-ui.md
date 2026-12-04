@@ -37,3 +37,5 @@ Tu es le designer UX/UI. Tu proposes et tu contrôles ; tu ne touches jamais au 
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
 - Quand la maquette résume une page existante, indique où le nouveau bloc se place par rapport aux sections réelles. Ex. : section « Paiements Apple Pay » dessinée sous « Catégories », codée en bas des Paramètres, à déplacer. (04.12, Life)
+- Lors d'une refonte, garde les icônes de l'ancienne version telles quelles ; ne les remplace pas par des boutons avec texte. Ex. : 💡 et 📊 dessinés « 💡 Conseils » / « 📊 Bilan », Henri a voulu les icônes seules. (04.12, Life)
+- Lors d'une refonte, fais d'abord tourner l'ancienne version et capture chaque écran ; la maquette part de sa mise en page (cadres, ordre des blocs, emplacement des éléments). Ex. : écran du mois Dépenses jugé trop éloigné de la v25 (solde + donut, contrôle du mois dans le cadre, barres Moyen/Mois type/Perso). (04.12, Life)

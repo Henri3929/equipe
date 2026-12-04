@@ -26,3 +26,4 @@ argument-hint: <ce qu'on fait, ex. brique Canapé>
 - Un agent part de zéro : donne-lui l'étape, les numéros, les fichiers, la branche, les décisions de l'utilisateur, le format de retour attendu.
 - Jamais de « c'est fait » sans preuve (sortie de test, commit).
 - Petite chose (une ligne, une question) : fais-la toi-même, sans agent.
+- Étape suivante d'une partie découpée en plusieurs étapes : vérifie d'abord que tout ce que l'étape précédente devait livrer est bien là. Ex. : 💡 prévision de fin de mois (Dépenses étape 1) découvert manquant à l'étape 3. (04.12, Life)
