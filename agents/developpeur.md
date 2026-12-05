@@ -32,3 +32,4 @@ Fichiers modifiés · commits · ligne de bilan des tests (copiée) · incertain
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
 - Respecte la maquette validée par l'utilisateur avant tout : si d'anciens tests ou libellés s'y opposent, adapte les tests plutôt que de t'écarter de la maquette. Ex. : Canapé, anciens filtres gardés pour faire passer les tests au lieu des 3 boutons validés. (03.12, Life)
+- Quand tu reprends un existant, liste dans ton retour toute fonction de l'ancienne version que tu ne reprends pas, au lieu de la couper en silence. Ex. : Chef, minuteurs du mode Cuisine omis sans le dire, Henri les voulait. (05.12, Life)
