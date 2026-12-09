@@ -32,3 +32,4 @@ Rien sans preuve : sortie de test ou capture.
 
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
+- Teste avec une valeur différente de celle par défaut (devise, langue, réglage), sinon le test passe même si le code l'ignore. Ex. : Vacances, dépenses testées en CHF (devise par défaut) : rien ne prouvait que la devise propre au voyage était utilisée. (09.12, Life)
