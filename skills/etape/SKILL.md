@@ -8,7 +8,7 @@ argument-hint: <ce qu'on fait, ex. brique Canapé>
 ## 1. Préparer (rien n'est codé)
 1. **Cadrage** : `produit` → besoin, version la plus simple, coupé, critères d'acceptation. Inclus ce que le `CLAUDE.md` dit déjà (liste des fonctions, décisions).
 2. **Technique** : `architecte` si la structure ou les données bougent, ou s'il faut reprendre un existant (fiche de reprise ; réutiliser une fiche existante au lieu de la refaire).
-3. **Maquette** : `ux-ui` si un écran change (en parallèle de l'architecte quand c'est possible).
+3. **Maquette** : `ux-ui` si un écran change (en parallèle de l'architecte quand c'est possible). Petit changement qui reprend un élément existant (ex. un menu déroulant déjà présent ailleurs) → pas de maquette : coder après « Let's go », puis montrer des captures ordi + iPhone avant « Fusionne ». Maquette seulement pour un nouvel écran ou un changement d'ampleur. (18.12, Décroche)
 4. **🟢 Accord 1** : présente à l'utilisateur, en puces : ce qui est fait · coupé · maquette (envoie le PNG) · risques · questions. **Arrête-toi** jusqu'à « Let's go ».
 
 ## 2. Réaliser (sans déranger l'utilisateur)
