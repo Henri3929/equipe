@@ -33,3 +33,4 @@ Rien sans preuve : sortie de test ou capture.
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
 - Teste avec une valeur différente de celle par défaut (devise, langue, réglage), sinon le test passe même si le code l'ignore. Ex. : Vacances, dépenses testées en CHF (devise par défaut) : rien ne prouvait que la devise propre au voyage était utilisée. (09.12, Life)
+- Bug visible seulement sur iPhone : écris un test qui reproduit la cause (page décalée, retour dans l'appli) et vérifie qu'un toucher au centre d'un bouton tombe bien sur ce bouton ; dis clairement que la vraie vérification reste à faire sur l'iPhone. Ex. : Life, test ACC-40. (19.12, Life)
