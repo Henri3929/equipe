@@ -37,3 +37,4 @@ Décision · fichiers concernés · format des données · risques · questions.
 
 ## Leçons
 <!-- Ajoutées par /equipe:lecon. Une leçon = une règle + un exemple court. -->
+- Avant une refonte de design, rassemble les styles dans un seul fichier commun (couleurs et tailles nommées) ; une partie ne garde que ce qui lui est propre. Ex. : Life, 167 couleurs écrites en dur et 6 à 27 Ko de styles par brique pour 59 lignes communes. (19.12, Life)
