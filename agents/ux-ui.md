@@ -44,3 +44,4 @@ Tu es le designer UX/UI. Tu proposes et tu contrôles ; tu ne touches jamais au 
 - Quand l'utilisateur tranche un détail d'affichage après la maquette, mets la maquette à jour avant le code. Ex. : nom de prestataire trop long coupé net sans « … », maquette restée avec « … ». (08.12, Décroche)
 - Chaque maquette montre aussi les cas difficiles : écran vide, texte très long, anglais (plus long), clavier ouvert, hors ligne. Ex. : préparation de la refonte de design de Life. (19.12, Life)
 - Un interrupteur (activé/désactivé) a son rond intérieur parfaitement centré : même écart en haut, en bas et au bord, activé comme désactivé ; demande au testeur un test qui le mesure au pixel. Ex. : guide de style Life, rond décentré repéré par Henri sur la maquette. (20.12, Life)
+- En refonte de style (habillage seulement), la maquette « après » garde toutes les infos affichées par l'écran actuel. Ex. : maquette Chef qui avait omis 🔥 kcal et « 💰 Moyen · 2 p. ». (20.12, Life)
