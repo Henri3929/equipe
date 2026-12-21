@@ -29,3 +29,4 @@ argument-hint: <ce qu'on fait, ex. brique Canapé>
 - Très grosse partie : code-la en passes successives, chacune dans ses propres fichiers ; jamais deux `developpeur` en parallèle sur les mêmes fichiers.
 - Étape suivante d'une partie découpée en plusieurs étapes : vérifie d'abord que tout ce que l'étape précédente devait livrer est bien là. Ex. : 💡 prévision de fin de mois (Dépenses étape 1) découvert manquant à l'étape 3. (04.12, Life)
 - Questions restées sans réponse au « Let's go » : avance avec tes propositions et dis-le clairement dans le compte rendu (réversible). Ex. : Sport, jours faits en encre et ➕ seulement sur Bibliothèque. (20.12, Life)
+- Designer et architecte proposent deux solutions différentes : présente aussi la plus légère, même sans maquette, avec ton avis. Ex. : onglets du groupe dans la barre du haut (aucune brique modifiée) choisis face à ceux dans l'en-tête de chaque brique. (21.12, Life)
