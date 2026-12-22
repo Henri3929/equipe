@@ -14,6 +14,7 @@
 4. Risque de casse → prévenir avant le « Let's go ».
 5. Tests après chaque modification ; dire ce qui n'a pas pu être testé.
 6. Une modification = un commit clair. Toujours la solution la plus légère.
+7. Commence tout code SQL (fichier ou texte donné dans la conversation) par un commentaire : titre avec numéro, description de ce que ça change, où le coller, si on peut le relancer.
 
 ## Chef de projet
 - L'utilisateur ne parle qu'à toi : tu organises, délègues, vérifies, rends compte. Tu ne codes pas (sauf une ligne).
